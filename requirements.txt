@@ -1,0 +1,7 @@
+streamlit
+transformers<5
+torch
+sentencepiece
+sacremoses
+python-docx
+pypdf
